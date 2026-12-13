@@ -35,7 +35,7 @@ else{
 */
 
 //switch statement
-
+/*
 
 let day = 3;
 switch(day){
@@ -55,7 +55,15 @@ switch(day){
     default : console.log("Invalid Day");
 }
 
+*/
+// Even numbers 1 to 100 using for loop
 
+for(let i=1; i<=100; i++){
+    if(i % 2 == 0){
+        console.log(i);
+    }
+    
+}
 
 
 
